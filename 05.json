@@ -1,0 +1,23 @@
+[
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-10 19:47:20",
+    "file": "05.js",
+    "line": 2,
+    "column": 8
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-10 19:48:01",
+    "file": "05.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-10 19:48:17",
+    "file": "05.js",
+    "line": 4,
+    "column": 1
+  }
+]

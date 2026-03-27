@@ -1,0 +1,79 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-06 21:55:49",
+    "file": "decremento.js",
+    "line": 1,
+    "column": 11
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-06 21:55:51",
+    "file": "decremento.js",
+    "line": 1,
+    "column": 20
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-06 21:56:03",
+    "file": "decremento.js",
+    "line": 2,
+    "column": 13
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-06 21:56:06",
+    "file": "decremento.js",
+    "line": 2,
+    "column": 22
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 21:58:30",
+    "file": "decremento.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:00:47",
+    "file": "decremento.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-06 22:02:09",
+    "file": "decremento.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-06 22:02:09",
+    "file": "decremento.js",
+    "line": 1,
+    "column": 11
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-06 22:02:09",
+    "file": "decremento.js",
+    "line": 1,
+    "column": 20
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 22:02:41",
+    "file": "decremento.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:03:06",
+    "file": "decremento.js",
+    "line": 3,
+    "column": 5
+  }
+]

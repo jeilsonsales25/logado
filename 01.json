@@ -1,0 +1,107 @@
+[
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-24 20:34:35",
+    "file": "01.js",
+    "line": 1,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-24 20:34:56",
+    "file": "01.js",
+    "line": 2,
+    "column": 15
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-24 20:35:49",
+    "file": "01.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-02-24 20:39:42",
+    "file": "01.js",
+    "line": 1,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-24 20:40:11",
+    "file": "01.js",
+    "line": 1,
+    "column": 26
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-02-24 20:40:25",
+    "file": "01.js",
+    "line": 2,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-24 20:40:28",
+    "file": "01.js",
+    "line": 2,
+    "column": 26
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-03 20:19:42",
+    "file": "01.js",
+    "line": 1,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 20:19:44",
+    "file": "01.js",
+    "line": 1,
+    "column": 18
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-03 20:20:04",
+    "file": "01.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:20:33",
+    "file": "01.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 20:20:36",
+    "file": "01.js",
+    "line": 3,
+    "column": 12
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-03 20:20:48",
+    "file": "01.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:20:54",
+    "file": "01.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 20:20:56",
+    "file": "01.js",
+    "line": 6,
+    "column": 12
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 19:33:33",
+    "file": "buble.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-25 19:34:17",
+    "file": "buble.js",
+    "line": 6,
+    "column": 9
+  }
+]

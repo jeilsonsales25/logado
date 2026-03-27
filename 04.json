@@ -1,0 +1,72 @@
+[
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 20:45:27",
+    "file": "04.js",
+    "line": 3,
+    "column": 13
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 20:46:26",
+    "file": "04.js",
+    "line": 5,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 20:49:17",
+    "file": "04.js",
+    "line": 5,
+    "column": 13
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 22:08:29",
+    "file": "04.js",
+    "line": 6,
+    "column": 14
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-03 22:09:17",
+    "file": "04.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 22:09:49",
+    "file": "04.js",
+    "line": 8,
+    "column": 9
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 22:12:46",
+    "file": "04.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 22:13:09",
+    "file": "04.js",
+    "line": 11,
+    "column": 14
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 22:18:46",
+    "file": "04.js",
+    "line": 5,
+    "column": 10
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 22:19:02",
+    "file": "04.js",
+    "line": 8,
+    "column": 1
+  }
+]

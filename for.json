@@ -1,0 +1,44 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:18:46",
+    "file": "for.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:20:45",
+    "file": "for.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-02-20 21:24:51",
+    "file": "for.js",
+    "line": 2,
+    "column": 6
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:31:33",
+    "file": "for.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:33:38",
+    "file": "for.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:38:17",
+    "file": "for.js",
+    "line": 9,
+    "column": 1
+  }
+]

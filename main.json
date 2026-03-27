@@ -1,0 +1,23 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-20 20:36:44",
+    "file": "main.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-20 20:39:56",
+    "file": "main.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-20 20:40:22",
+    "file": "main.js",
+    "line": 2,
+    "column": 1
+  }
+]

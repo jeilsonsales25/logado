@@ -1,0 +1,135 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-03 20:22:04",
+    "file": "02.js",
+    "line": 1,
+    "column": 17
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-03 20:22:06",
+    "file": "02.js",
+    "line": 1,
+    "column": 26
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-03 20:23:15",
+    "file": "02.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:23:40",
+    "file": "02.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-03 20:23:52",
+    "file": "02.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:24:40",
+    "file": "02.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:26:37",
+    "file": "02.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:27:22",
+    "file": "02.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 20:27:31",
+    "file": "02.js",
+    "line": 4,
+    "column": 9
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 20:27:54",
+    "file": "02.js",
+    "line": 4,
+    "column": 9
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-03 20:28:32",
+    "file": "02.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 20:29:10",
+    "file": "02.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-03 21:50:59",
+    "file": "02.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 21:51:05",
+    "file": "02.js",
+    "line": 9,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 21:51:08",
+    "file": "02.js",
+    "line": 9,
+    "column": 11
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 21:51:10",
+    "file": "02.js",
+    "line": 9,
+    "column": 12
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-03 21:55:05",
+    "file": "02.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-03 21:55:40",
+    "file": "02.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 21:55:42",
+    "file": "02.js",
+    "line": 6,
+    "column": 12
+  }
+]

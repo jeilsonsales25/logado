@@ -1,0 +1,30 @@
+[
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-02-24 21:57:34",
+    "file": "exercicio_03.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-24 21:58:04",
+    "file": "exercicio_03.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-02-24 21:58:15",
+    "file": "exercicio_03.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-24 21:58:20",
+    "file": "exercicio_03.js",
+    "line": 5,
+    "column": 5
+  }
+]

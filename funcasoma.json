@@ -1,0 +1,247 @@
+[
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:16:59",
+    "file": "funcasoma.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:17:54",
+    "file": "funcasoma.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-25 21:18:15",
+    "file": "funcasoma.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:18:23",
+    "file": "funcasoma.js",
+    "line": 4,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:18:36",
+    "file": "funcasoma.js",
+    "line": 4,
+    "column": 18
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-25 21:19:07",
+    "file": "funcasoma.js",
+    "line": 5,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:19:20",
+    "file": "funcasoma.js",
+    "line": 5,
+    "column": 18
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:19:52",
+    "file": "funcasoma.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:23:48",
+    "file": "funcasoma.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:35:52",
+    "file": "funcasoma.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:36:11",
+    "file": "funcasoma.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:36:51",
+    "file": "funcasoma.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:37:21",
+    "file": "funcasoma.js",
+    "line": 11,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:39:55",
+    "file": "funcasoma.js",
+    "line": 16,
+    "column": 7
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:42:50",
+    "file": "funcasoma.js",
+    "line": 14,
+    "column": 13
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-25 21:58:22",
+    "file": "funcasoma.js",
+    "line": 15,
+    "column": 9
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:58:26",
+    "file": "funcasoma.js",
+    "line": 15,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:58:31",
+    "file": "funcasoma.js",
+    "line": 15,
+    "column": 18
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:58:58",
+    "file": "funcasoma.js",
+    "line": 16,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:59:01",
+    "file": "funcasoma.js",
+    "line": 16,
+    "column": 18
+  },
+  {
+    "keyword": "switch",
+    "timestamp": "2026-03-25 21:59:28",
+    "file": "funcasoma.js",
+    "line": 17,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:59:52",
+    "file": "funcasoma.js",
+    "line": 19,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:00:17",
+    "file": "funcasoma.js",
+    "line": 19,
+    "column": 26
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:00:37",
+    "file": "funcasoma.js",
+    "line": 21,
+    "column": 13
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:00:51",
+    "file": "funcasoma.js",
+    "line": 21,
+    "column": 35
+  },
+  {
+    "keyword": "case",
+    "timestamp": "2026-03-25 22:01:52",
+    "file": "funcasoma.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:02:02",
+    "file": "funcasoma.js",
+    "line": 21,
+    "column": 13
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:02:16",
+    "file": "funcasoma.js",
+    "line": 21,
+    "column": 35
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:02:51",
+    "file": "funcasoma.js",
+    "line": 23,
+    "column": 17
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:03:07",
+    "file": "funcasoma.js",
+    "line": 23,
+    "column": 43
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:03:30",
+    "file": "funcasoma.js",
+    "line": 25,
+    "column": 21
+  },
+  {
+    "keyword": "toFixed",
+    "timestamp": "2026-03-25 22:03:49",
+    "file": "funcasoma.js",
+    "line": 25,
+    "column": 40
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:04:00",
+    "file": "funcasoma.js",
+    "line": 25,
+    "column": 52
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:04:12",
+    "file": "funcasoma.js",
+    "line": 27,
+    "column": 25
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 22:12:32",
+    "file": "funcasoma.js",
+    "line": 30,
+    "column": 2
+  }
+]

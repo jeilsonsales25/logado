@@ -1,0 +1,86 @@
+[
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-05 21:52:59",
+    "file": "time.js",
+    "line": 1,
+    "column": 11
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-05 21:53:19",
+    "file": "time.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-05 21:53:19",
+    "file": "time.js",
+    "line": 2,
+    "column": 11
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-05 21:53:33",
+    "file": "time.js",
+    "line": 3,
+    "column": 2
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-05 21:54:29",
+    "file": "time.js",
+    "line": 3,
+    "column": 8
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-05 21:58:48",
+    "file": "time.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "toUpperCase",
+    "timestamp": "2026-03-05 22:03:27",
+    "file": "time.js",
+    "line": 1,
+    "column": 10
+  },
+  {
+    "keyword": "do",
+    "timestamp": "2026-03-05 22:18:33",
+    "file": "time.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 22:18:41",
+    "file": "time.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "toUpperCase",
+    "timestamp": "2026-03-05 22:23:31",
+    "file": "time.js",
+    "line": 4,
+    "column": 25
+  },
+  {
+    "keyword": "toUpperCase",
+    "timestamp": "2026-03-05 22:28:02",
+    "file": "time.js",
+    "line": 2,
+    "column": 26
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-05 22:28:21",
+    "file": "time.js",
+    "line": 4,
+    "column": 20
+  }
+]
